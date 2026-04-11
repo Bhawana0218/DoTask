@@ -1,0 +1,59 @@
+
+@import "tailwindcss";
+
+:root {
+  --primary-color: #0B132B; /* Navy blue */
+  --secondary-color: #F8FAFC; /* Light gray */
+  --text-color: #fff; /* White */
+  --background-color: #0B132B; /* Navy blue */
+  --border-color: #CBD5E1; /* Light gray */
+  /* ... other variables ... */
+}
+
+/* Apply the variables to relevant elements */
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+/* ... other styles ... */
+
+body {
+  background-color: #F8FAFC;
+  color: #0B132B;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+
+/* Add to your global CSS or index.css */
+@keyframes checkmark {
+  0% { transform: scale(0); opacity: 0; }
+  50% { transform: scale(1.3); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes dropdown {
+  from { opacity: 0; transform: translateY(-8px) scale(0.95); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes confetti {
+  0% { transform: translateY(0) rotate(0deg) scale(0); opacity: 1; }
+  50% { opacity: 1; }
+  100% { transform: translateY(-40px) rotate(180deg) scale(1); opacity: 0; }
+}
+
+.animate-checkmark { animation: checkmark 0.25s ease-out forwards; }
+.animate-dropdown { animation: dropdown 0.15s ease-out forwards; }
+.animate-confetti { animation: confetti 0.8s ease-out forwards; }
+
+/* Smooth scroll for overflow content */
+.smooth-scroll {
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 #f1f5f9;
+}
+.smooth-scroll::-webkit-scrollbar { width: 4px; }
+.smooth-scroll::-webkit-scrollbar-track { background: #f1f5f9; border-radius: 4px; }
+.smooth-scroll::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+.smooth-scroll::-webkit-scrollbar-thumb:hover { background: #94a3b8; }

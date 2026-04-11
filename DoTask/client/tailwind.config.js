@@ -1,0 +1,18 @@
+export default {
+  content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
+  theme: {
+    extend: {
+      colors: {
+        navy: {
+          900: '#0B132B',
+          800: '#1C2541',
+          700: '#3A506B',
+        },
+        brand: {
+          500: '#5BC0BE', // Soft accent for interactions
+        }
+      }
+    }
+  },
+  plugins: []
+}
