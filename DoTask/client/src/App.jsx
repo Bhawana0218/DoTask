@@ -5,10 +5,8 @@ import TaskItem from './components/TaskItem';
 // import './App.css';
 import './index.css';
 
-/**
- * DoTask — Main Application Component
- * Professional dark cyan task management interface
- * Compact, interactive, and highly functional
+/*
+ Main Application Component
  */
 export default function App() {
   const { tasks, loading, error, addTask, toggleTask, removeTask, updateTask } = useTasks();
