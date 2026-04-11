@@ -1,8 +1,8 @@
 import { useState, useEffect, useRef } from 'react';
 
-/**
- * DoTask - Professional Task Input Component
- * A polished, accessible task creation form with dark cyan theme
+/*
+ Task Input Component
+
  */
 export default function TaskForm({ onSubmit, loading }) {
   const [title, setTitle] = useState('');
